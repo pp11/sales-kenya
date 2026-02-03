@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="SalesRegisterDataSet" targetNamespace="http://tempuri.org/SalesRegisterDataSet.xsd" xmlns:mstns="http://tempuri.org/SalesRegisterDataSet.xsd" xmlns="http://tempuri.org/SalesRegisterDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=silsqadb1;Persist Security Info=True;User ID=STL_ERP_SDS;Password=STL_SDS;Unicode=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="silsqadb1.STL_ERP_SDS" Provider="System.Data.OracleClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="SalesRegisterDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="SalesRegisterDataSet" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="SalesRegisterDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable1" msprop:Generator_RowEvHandlerName="DataTable1RowChangeEventHandler" msprop:Generator_RowDeletedName="DataTable1RowDeleted" msprop:Generator_RowDeletingName="DataTable1RowDeleting" msprop:Generator_RowEvArgName="DataTable1RowChangeEvent" msprop:Generator_TablePropName="DataTable1" msprop:Generator_RowChangedName="DataTable1RowChanged" msprop:Generator_UserTableName="DataTable1" msprop:Generator_RowChangingName="DataTable1RowChanging" msprop:Generator_RowClassName="DataTable1Row" msprop:Generator_TableClassName="DataTable1DataTable" msprop:Generator_TableVarName="tableDataTable1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PRODUCT_CODE" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="PRODUCT_CODEColumn" msprop:Generator_ColumnPropNameInRow="PRODUCT_CODE" msprop:Generator_UserColumnName="PRODUCT_CODE" msprop:Generator_ColumnVarNameInTable="columnPRODUCT_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="SKU_NAME" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="SKU_NAMEColumn" msprop:Generator_ColumnPropNameInRow="SKU_NAME" msprop:Generator_UserColumnName="SKU_NAME" msprop:Generator_ColumnVarNameInTable="columnSKU_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="PACK_SIZE" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="PACK_SIZEColumn" msprop:Generator_ColumnPropNameInRow="PACK_SIZE" msprop:Generator_UserColumnName="PACK_SIZE" msprop:Generator_ColumnVarNameInTable="columnPACK_SIZE" type="xs:string" minOccurs="0" />
+              <xs:element name="SALES_QTY" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="SALES_QTYColumn" msprop:Generator_ColumnPropNameInRow="SALES_QTY" msprop:Generator_UserColumnName="SALES_QTY" msprop:Generator_ColumnVarNameInTable="columnSALES_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="TP_AMOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="TP_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="TP_AMOUNT" msprop:Generator_UserColumnName="TP_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnTP_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="VAT_AMOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="VAT_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="VAT_AMOUNT" msprop:Generator_UserColumnName="VAT_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnVAT_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="TOTAL_AMOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="TOTAL_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="TOTAL_AMOUNT" msprop:Generator_UserColumnName="TOTAL_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnTOTAL_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="TOTAL_DISCOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="TOTAL_DISCOUNTColumn" msprop:Generator_ColumnPropNameInRow="TOTAL_DISCOUNT" msprop:Generator_UserColumnName="TOTAL_DISCOUNT" msprop:Generator_ColumnVarNameInTable="columnTOTAL_DISCOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="NET_AMOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="NET_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="NET_AMOUNT" msprop:Generator_UserColumnName="NET_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnNET_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="CUMUL_NET_AMOUNT" msprop:Generator_ColumnPropNameInTable="CUMUL_NET_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="CUMUL_NET_AMOUNT" msprop:Generator_UserColumnName="CUMUL_NET_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnCUMUL_NET_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="CUMUL_RETAIL_AMOUNT" msprop:Generator_ColumnPropNameInTable="CUMUL_RETAIL_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="CUMUL_RETAIL_AMOUNT" msprop:Generator_UserColumnName="CUMUL_RETAIL_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnCUMUL_RETAIL_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="CUMUL_TENDER_AMOUNT" msprop:Generator_ColumnPropNameInTable="CUMUL_TENDER_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="CUMUL_TENDER_AMOUNT" msprop:Generator_UserColumnName="CUMUL_TENDER_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnCUMUL_TENDER_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="NET_TENDER_AMOUNT" msprop:Generator_ColumnPropNameInTable="NET_TENDER_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="NET_TENDER_AMOUNT" msprop:Generator_UserColumnName="NET_TENDER_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnNET_TENDER_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="NET_RETAIL_AMOUNT" msprop:Generator_ColumnPropNameInTable="NET_RETAIL_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="NET_RETAIL_AMOUNT" msprop:Generator_UserColumnName="NET_RETAIL_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnNET_RETAIL_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="RETURN_QTY" msprop:Generator_ColumnPropNameInTable="RETURN_QTYColumn" msprop:Generator_ColumnPropNameInRow="RETURN_QTY" msprop:Generator_UserColumnName="RETURN_QTY" msprop:Generator_ColumnVarNameInTable="columnRETURN_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="RET_TP_AMOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="RET_TP_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="RET_TP_AMOUNT" msprop:Generator_UserColumnName="RET_TP_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnRET_TP_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="RET_VAT_AMOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="RET_VAT_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="RET_VAT_AMOUNT" msprop:Generator_UserColumnName="RET_VAT_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnRET_VAT_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="RET_TOTAL_AMOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="RET_TOTAL_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="RET_TOTAL_AMOUNT" msprop:Generator_UserColumnName="RET_TOTAL_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnRET_TOTAL_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="RET_DISCOUNT_AMOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="RET_DISCOUNT_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="RET_DISCOUNT_AMOUNT" msprop:Generator_UserColumnName="RET_DISCOUNT_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnRET_DISCOUNT_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="NET_RETURN_AMOUNT" msdata:Caption="DataColumn1" msprop:Generator_ColumnPropNameInTable="NET_RETURN_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="NET_RETURN_AMOUNT" msprop:Generator_UserColumnName="NET_RETURN_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnNET_RETURN_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="NET_TARGET_VALUE" msprop:Generator_UserColumnName="NET_TARGET_VALUE" msprop:Generator_ColumnPropNameInTable="NET_TARGET_VALUEColumn" msprop:Generator_ColumnPropNameInRow="NET_TARGET_VALUE" msprop:Generator_ColumnVarNameInTable="columnNET_TARGET_VALUE" type="xs:string" minOccurs="0" />
+              <xs:element name="CUMUL_RETAIL_ACHI" msprop:Generator_UserColumnName="CUMUL_RETAIL_ACHI" msprop:Generator_ColumnPropNameInTable="CUMUL_RETAIL_ACHIColumn" msprop:Generator_ColumnPropNameInRow="CUMUL_RETAIL_ACHI" msprop:Generator_ColumnVarNameInTable="columnCUMUL_RETAIL_ACHI" type="xs:string" minOccurs="0" />
+              <xs:element name="LAST_MONTH_RETAIL_SALES" msprop:Generator_ColumnPropNameInRow="LAST_MONTH_RETAIL_SALES" msprop:Generator_ColumnPropNameInTable="LAST_MONTH_RETAIL_SALESColumn" msprop:Generator_ColumnVarNameInTable="columnLAST_MONTH_RETAIL_SALES" msprop:Generator_UserColumnName="LAST_MONTH_RETAIL_SALES" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

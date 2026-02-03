@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="InvoiceDataSet" targetNamespace="http://tempuri.org/InvoiceDataSet.xsd" xmlns:mstns="http://tempuri.org/InvoiceDataSet.xsd" xmlns="http://tempuri.org/InvoiceDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="1" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=silsqadb1;Persist Security Info=True;User ID=STL_ERP_SDS;Password=STL_SDS;Unicode=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="silsqadb1.STL_ERP_SDS" Provider="System.Data.OracleClient" />
+          <Connection ConnectionStringObject="Data Source=sildemodb1;User ID=STL_ERP_SDS;Password=STL_SDS;Unicode=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="sildemodb1.STL_ERP_SDS" Provider="System.Data.OracleClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="DataTable1TableAdapter" GeneratorDataComponentClassName="DataTable1TableAdapter" Name="DataTable1" UserDataComponentName="DataTable1TableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="sildemodb1.STL_ERP_SDS" DbObjectName="" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>select '' SL, '' INVOICE_NO
+    ,    '' INVOICE_DATE
+   ,     '' INVOICE_UNIT_NAME
+    ,   '' MST_ID
+   ,    ''  TYPE
+   ,    0  LOADING_CHARGE_AMOUNT
+    ,   '' INVOICE_TYPE_CODE
+    ,    '' INVOICE_TYPE_NAME
+    ,   '' ORDER_NO
+    ,   '' ENTERED_BY
+    ,   '' DELIVERY_DATE
+    ,   '' CUSTOMER_CODE
+    ,   '' MARKET_CODE
+    ,   '' MARKET_ID
+    ,   '' MARKET_NAME
+    ,   '' CUSTOMER_ID
+    ,   '' CUSTOMER_NAME
+    ,   '' CUSTOMER_ADDRESS 
+    ,   '' CONTACT_PERSON_NO
+    ,   '' CUSTOMER_CONTACT
+    ,   0 TDS_AMOUNT
+    ,   '' INVOICE_ADJUSTMENT_AMOUNT
+    ,   '' ADJUSTMENT_AMOUNT
+    ,   0 NET_INVOICE_AMOUNT
+  ,   0 NET_ORDER_AMOUNT
+    ,   '' REMARKS
+    ,   '' SKU_ID
+    ,   '' SKU_CODE
+    ,   '' SKU_NAME
+    ,   '' PACK_SIZE
+    ,   0 INVOICE_QTY
+    ,   '' UNIT_TP
+    ,   0 CUST_DISCOUNT
+    ,   0 BONUS_DISCOUNT
+    ,   0 TOTAL_AMOUNT
+    ,   '' NET_PRODUCT_AMOUNT
+    ,   '' BONUS_STATUS 
+    ,   NULL EMPLOYEE_NAME
+    ,   0 OPENING_BALANCE
+    ,   0 SLNO
+    ,   0 PRINT_COUNT
+    ,   0 PRINT_PREVIEW_COUNT
+    ,   NULL LAST_DD_NO
+    ,   NULL LAST_DD_DATE
+    ,   0 LAST_COLLECTION_AMOUNT
+    ,   NULL LAST_COLLECTION_DATE
+   ,   '' INVOICE_ADJUSTMENT
+   ,   '' INV_GIFT_DETAILS
+   ,   0 COMBO_DISCOUNT
+    FROM ORDER_MST M
+LEFT OUTER JOIN ORDER_DTL D ON M.ORDER_MST_ID= D.ORDER_MST_ID
+LEFT OUTER JOIN CUSTOMER_INFO C ON C.CUSTOMER_ID= M.CUSTOMER_ID
+LEFT OUTER JOIN PRODUCT_INFO I on I.SKU_ID= D.SKU_ID
+LEFT OUTER JOIN User_Info U ON U.USER_ID=M.ENTERED_BY
+LEFT OUTER JOIN MARKET_INFO MI ON MI.MARKET_ID= M.MARKET_ID
+LEFT OUTER JOIN CUSTOMER_TYPE_INFO CI ON CI.CUSTOMER_TYPE_ID= C.CUSTOMER_TYPE_ID
+Where Rownum=1</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="SL" DataSetColumn="SL" />
+              <Mapping SourceColumn="ORDER_NO" DataSetColumn="ORDER_NO" />
+              <Mapping SourceColumn="MARKET_NAME" DataSetColumn="MARKET_NAME" />
+              <Mapping SourceColumn="EMPLOYEE_NAME" DataSetColumn="EMPLOYEE_NAME" />
+              <Mapping SourceColumn="CUSTOMER_CODE" DataSetColumn="CUSTOMER_CODE" />
+              <Mapping SourceColumn="CUSTOMER_NAME" DataSetColumn="CUSTOMER_NAME" />
+              <Mapping SourceColumn="CUSTOMER_ADDRESS" DataSetColumn="CUSTOMER_ADDRESS" />
+              <Mapping SourceColumn="PACK_SIZE" DataSetColumn="PACK_SIZE" />
+              <Mapping SourceColumn="SKU_NAME" DataSetColumn="SKU_NAME" />
+              <Mapping SourceColumn="REMARKS" DataSetColumn="REMARKS" />
+              <Mapping SourceColumn="INVOICE_NO" DataSetColumn="INVOICE_NO" />
+              <Mapping SourceColumn="INVOICE_DATE" DataSetColumn="INVOICE_DATE" />
+              <Mapping SourceColumn="MST_ID" DataSetColumn="MST_ID" />
+              <Mapping SourceColumn="INVOICE_TYPE_CODE" DataSetColumn="INVOICE_TYPE_CODE" />
+              <Mapping SourceColumn="INVOICE_TYPE_NAME" DataSetColumn="INVOICE_TYPE_NAME" />
+              <Mapping SourceColumn="ENTERED_BY" DataSetColumn="ENTERED_BY" />
+              <Mapping SourceColumn="DELIVERY_DATE" DataSetColumn="DELIVERY_DATE" />
+              <Mapping SourceColumn="MARKET_CODE" DataSetColumn="MARKET_CODE" />
+              <Mapping SourceColumn="MARKET_ID" DataSetColumn="MARKET_ID" />
+              <Mapping SourceColumn="CUSTOMER_ID" DataSetColumn="CUSTOMER_ID" />
+              <Mapping SourceColumn="INVOICE_ADJUSTMENT_AMOUNT" DataSetColumn="INVOICE_ADJUSTMENT_AMOUNT" />
+              <Mapping SourceColumn="SKU_ID" DataSetColumn="SKU_ID" />
+              <Mapping SourceColumn="SKU_CODE" DataSetColumn="SKU_CODE" />
+              <Mapping SourceColumn="UNIT_TP" DataSetColumn="UNIT_TP" />
+              <Mapping SourceColumn="NET_PRODUCT_AMOUNT" DataSetColumn="NET_PRODUCT_AMOUNT" />
+              <Mapping SourceColumn="BONUS_STATUS" DataSetColumn="BONUS_STATUS" />
+              <Mapping SourceColumn="OPENING_BALANCE" DataSetColumn="OPENING_BALANCE" />
+              <Mapping SourceColumn="SLNO" DataSetColumn="SLNO" />
+              <Mapping SourceColumn="LAST_DD_NO" DataSetColumn="LAST_DD_NO" />
+              <Mapping SourceColumn="LAST_DD_DATE" DataSetColumn="LAST_DD_DATE" />
+              <Mapping SourceColumn="LAST_COLLECTION_AMOUNT" DataSetColumn="LAST_COLLECTION_AMOUNT" />
+              <Mapping SourceColumn="LAST_COLLECTION_DATE" DataSetColumn="LAST_COLLECTION_DATE" />
+              <Mapping SourceColumn="TDS_AMOUNT" DataSetColumn="TDS_AMOUNT" />
+              <Mapping SourceColumn="NET_INVOICE_AMOUNT" DataSetColumn="NET_INVOICE_AMOUNT" />
+              <Mapping SourceColumn="INVOICE_QTY" DataSetColumn="INVOICE_QTY" />
+              <Mapping SourceColumn="TOTAL_AMOUNT" DataSetColumn="TOTAL_AMOUNT" />
+              <Mapping SourceColumn="CUST_DISCOUNT" DataSetColumn="CUST_DISCOUNT" />
+              <Mapping SourceColumn="BONUS_DISCOUNT" DataSetColumn="BONUS_DISCOUNT" />
+              <Mapping SourceColumn="CONTACT_PERSON_NO" DataSetColumn="CONTACT_PERSON_NO" />
+              <Mapping SourceColumn="PRINT_COUNT" DataSetColumn="PRINT_COUNT" />
+              <Mapping SourceColumn="PRINT_PREVIEW_COUNT" DataSetColumn="PRINT_PREVIEW_COUNT" />
+              <Mapping SourceColumn="INVOICE_ADJUSTMENT" DataSetColumn="INVOICE_ADJUSTMENT" />
+              <Mapping SourceColumn="INV_GIFT_DETAILS" DataSetColumn="INV_GIFT_DETAILS" />
+              <Mapping SourceColumn="TYPE" DataSetColumn="TYPE" />
+              <Mapping SourceColumn="INVOICE_UNIT_NAME" DataSetColumn="INVOICE_UNIT_NAME" />
+              <Mapping SourceColumn="LOADING_CHARGE_AMOUNT" DataSetColumn="LOADING_CHARGE_AMOUNT" />
+              <Mapping SourceColumn="COMBO_DISCOUNT" DataSetColumn="COMBO_DISCOUNT" />
+              <Mapping SourceColumn="CUSTOMER_CONTACT" DataSetColumn="CUSTOMER_CONTACT" />
+              <Mapping SourceColumn="ADJUSTMENT_AMOUNT" DataSetColumn="ADJUSTMENT_AMOUNT" />
+              <Mapping SourceColumn="NET_ORDER_AMOUNT" DataSetColumn="NET_ORDER_AMOUNT" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="InvoiceDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="InvoiceDataSet" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="InvoiceDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable1" msprop:Generator_RowEvHandlerName="DataTable1RowChangeEventHandler" msprop:Generator_RowDeletedName="DataTable1RowDeleted" msprop:Generator_RowDeletingName="DataTable1RowDeleting" msprop:Generator_RowEvArgName="DataTable1RowChangeEvent" msprop:Generator_TablePropName="DataTable1" msprop:Generator_RowChangedName="DataTable1RowChanged" msprop:Generator_UserTableName="DataTable1" msprop:Generator_RowChangingName="DataTable1RowChanging" msprop:Generator_RowClassName="DataTable1Row" msprop:Generator_TableClassName="DataTable1DataTable" msprop:Generator_TableVarName="tableDataTable1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SL" msprop:Generator_ColumnPropNameInTable="SLColumn" msprop:Generator_ColumnPropNameInRow="SL" msprop:Generator_UserColumnName="SL" msprop:Generator_ColumnVarNameInTable="columnSL" type="xs:string" minOccurs="0" />
+              <xs:element name="ORDER_NO" msprop:Generator_ColumnPropNameInTable="ORDER_NOColumn" msprop:Generator_ColumnPropNameInRow="ORDER_NO" msprop:Generator_UserColumnName="ORDER_NO" msprop:Generator_ColumnVarNameInTable="columnORDER_NO" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MARKET_NAME" msprop:Generator_ColumnPropNameInTable="MARKET_NAMEColumn" msprop:Generator_ColumnPropNameInRow="MARKET_NAME" msprop:Generator_UserColumnName="MARKET_NAME" msprop:Generator_ColumnVarNameInTable="columnMARKET_NAME" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="EMPLOYEE_NAME" msprop:Generator_ColumnPropNameInTable="EMPLOYEE_NAMEColumn" msprop:Generator_ColumnPropNameInRow="EMPLOYEE_NAME" msprop:Generator_UserColumnName="EMPLOYEE_NAME" msprop:Generator_ColumnVarNameInTable="columnEMPLOYEE_NAME" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CUSTOMER_CODE" msprop:Generator_ColumnPropNameInTable="CUSTOMER_CODEColumn" msprop:Generator_ColumnPropNameInRow="CUSTOMER_CODE" msprop:Generator_UserColumnName="CUSTOMER_CODE" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_CODE" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CUSTOMER_NAME" msprop:Generator_ColumnPropNameInTable="CUSTOMER_NAMEColumn" msprop:Generator_ColumnPropNameInRow="CUSTOMER_NAME" msprop:Generator_UserColumnName="CUSTOMER_NAME" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_NAME" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CUSTOMER_ADDRESS" msprop:Generator_ColumnPropNameInTable="CUSTOMER_ADDRESSColumn" msprop:Generator_ColumnPropNameInRow="CUSTOMER_ADDRESS" msprop:Generator_UserColumnName="CUSTOMER_ADDRESS" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_ADDRESS" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="250" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PACK_SIZE" msprop:Generator_ColumnPropNameInTable="PACK_SIZEColumn" msprop:Generator_ColumnPropNameInRow="PACK_SIZE" msprop:Generator_UserColumnName="PACK_SIZE" msprop:Generator_ColumnVarNameInTable="columnPACK_SIZE" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SKU_NAME" msprop:Generator_ColumnPropNameInTable="SKU_NAMEColumn" msprop:Generator_ColumnPropNameInRow="SKU_NAME" msprop:Generator_UserColumnName="SKU_NAME" msprop:Generator_ColumnVarNameInTable="columnSKU_NAME" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="250" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="REMARKS" msprop:Generator_ColumnPropNameInTable="REMARKSColumn" msprop:Generator_ColumnPropNameInRow="REMARKS" msprop:Generator_UserColumnName="REMARKS" msprop:Generator_ColumnVarNameInTable="columnREMARKS" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="INVOICE_NO" msprop:Generator_ColumnPropNameInTable="INVOICE_NOColumn" msprop:Generator_ColumnPropNameInRow="INVOICE_NO" msprop:Generator_UserColumnName="INVOICE_NO" msprop:Generator_ColumnVarNameInTable="columnINVOICE_NO" type="xs:string" minOccurs="0" />
+              <xs:element name="INVOICE_DATE" msprop:Generator_ColumnPropNameInTable="INVOICE_DATEColumn" msprop:Generator_ColumnPropNameInRow="INVOICE_DATE" msprop:Generator_UserColumnName="INVOICE_DATE" msprop:Generator_ColumnVarNameInTable="columnINVOICE_DATE" type="xs:string" minOccurs="0" />
+              <xs:element name="MST_ID" msprop:Generator_ColumnPropNameInTable="MST_IDColumn" msprop:Generator_ColumnPropNameInRow="MST_ID" msprop:Generator_UserColumnName="MST_ID" msprop:Generator_ColumnVarNameInTable="columnMST_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="INVOICE_TYPE_CODE" msprop:Generator_ColumnPropNameInTable="INVOICE_TYPE_CODEColumn" msprop:Generator_ColumnPropNameInRow="INVOICE_TYPE_CODE" msprop:Generator_UserColumnName="INVOICE_TYPE_CODE" msprop:Generator_ColumnVarNameInTable="columnINVOICE_TYPE_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="INVOICE_TYPE_NAME" msprop:Generator_ColumnPropNameInTable="INVOICE_TYPE_NAMEColumn" msprop:Generator_ColumnPropNameInRow="INVOICE_TYPE_NAME" msprop:Generator_UserColumnName="INVOICE_TYPE_NAME" msprop:Generator_ColumnVarNameInTable="columnINVOICE_TYPE_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="ENTERED_BY" msprop:Generator_ColumnPropNameInTable="ENTERED_BYColumn" msprop:Generator_ColumnPropNameInRow="ENTERED_BY" msprop:Generator_UserColumnName="ENTERED_BY" msprop:Generator_ColumnVarNameInTable="columnENTERED_BY" type="xs:string" minOccurs="0" />
+              <xs:element name="DELIVERY_DATE" msprop:Generator_ColumnPropNameInTable="DELIVERY_DATEColumn" msprop:Generator_ColumnPropNameInRow="DELIVERY_DATE" msprop:Generator_UserColumnName="DELIVERY_DATE" msprop:Generator_ColumnVarNameInTable="columnDELIVERY_DATE" type="xs:string" minOccurs="0" />
+              <xs:element name="MARKET_CODE" msprop:Generator_ColumnPropNameInTable="MARKET_CODEColumn" msprop:Generator_ColumnPropNameInRow="MARKET_CODE" msprop:Generator_UserColumnName="MARKET_CODE" msprop:Generator_ColumnVarNameInTable="columnMARKET_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="MARKET_ID" msprop:Generator_ColumnPropNameInTable="MARKET_IDColumn" msprop:Generator_ColumnPropNameInRow="MARKET_ID" msprop:Generator_UserColumnName="MARKET_ID" msprop:Generator_ColumnVarNameInTable="columnMARKET_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="CUSTOMER_ID" msprop:Generator_ColumnPropNameInTable="CUSTOMER_IDColumn" msprop:Generator_ColumnPropNameInRow="CUSTOMER_ID" msprop:Generator_UserColumnName="CUSTOMER_ID" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="INVOICE_ADJUSTMENT_AMOUNT" msprop:Generator_ColumnPropNameInTable="INVOICE_ADJUSTMENT_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="INVOICE_ADJUSTMENT_AMOUNT" msprop:Generator_UserColumnName="INVOICE_ADJUSTMENT_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnINVOICE_ADJUSTMENT_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="SKU_ID" msprop:Generator_ColumnPropNameInTable="SKU_IDColumn" msprop:Generator_ColumnPropNameInRow="SKU_ID" msprop:Generator_UserColumnName="SKU_ID" msprop:Generator_ColumnVarNameInTable="columnSKU_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="SKU_CODE" msprop:Generator_ColumnPropNameInTable="SKU_CODEColumn" msprop:Generator_ColumnPropNameInRow="SKU_CODE" msprop:Generator_UserColumnName="SKU_CODE" msprop:Generator_ColumnVarNameInTable="columnSKU_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="UNIT_TP" msprop:Generator_ColumnPropNameInTable="UNIT_TPColumn" msprop:Generator_ColumnPropNameInRow="UNIT_TP" msprop:Generator_UserColumnName="UNIT_TP" msprop:Generator_ColumnVarNameInTable="columnUNIT_TP" type="xs:string" minOccurs="0" />
+              <xs:element name="NET_PRODUCT_AMOUNT" msprop:Generator_ColumnPropNameInTable="NET_PRODUCT_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="NET_PRODUCT_AMOUNT" msprop:Generator_UserColumnName="NET_PRODUCT_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnNET_PRODUCT_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="BONUS_STATUS" msprop:Generator_ColumnPropNameInTable="BONUS_STATUSColumn" msprop:Generator_ColumnPropNameInRow="BONUS_STATUS" msprop:Generator_UserColumnName="BONUS_STATUS" msprop:Generator_ColumnVarNameInTable="columnBONUS_STATUS" type="xs:string" minOccurs="0" />
+              <xs:element name="OPENING_BALANCE" msprop:Generator_ColumnPropNameInTable="OPENING_BALANCEColumn" msprop:Generator_ColumnPropNameInRow="OPENING_BALANCE" msprop:Generator_UserColumnName="OPENING_BALANCE" msprop:Generator_ColumnVarNameInTable="columnOPENING_BALANCE" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SLNO" msprop:Generator_ColumnPropNameInTable="SLNOColumn" msprop:Generator_ColumnPropNameInRow="SLNO" msprop:Generator_UserColumnName="SLNO" msprop:Generator_ColumnVarNameInTable="columnSLNO" type="xs:decimal" minOccurs="0" />
+              <xs:element name="LAST_DD_NO" msprop:Generator_ColumnPropNameInTable="LAST_DD_NOColumn" msprop:Generator_ColumnPropNameInRow="LAST_DD_NO" msprop:Generator_UserColumnName="LAST_DD_NO" msprop:Generator_ColumnVarNameInTable="columnLAST_DD_NO" type="xs:string" minOccurs="0" />
+              <xs:element name="LAST_DD_DATE" msprop:Generator_ColumnPropNameInTable="LAST_DD_DATEColumn" msprop:Generator_ColumnPropNameInRow="LAST_DD_DATE" msprop:Generator_UserColumnName="LAST_DD_DATE" msprop:Generator_ColumnVarNameInTable="columnLAST_DD_DATE" type="xs:string" minOccurs="0" />
+              <xs:element name="LAST_COLLECTION_AMOUNT" msprop:Generator_ColumnPropNameInTable="LAST_COLLECTION_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="LAST_COLLECTION_AMOUNT" msprop:Generator_UserColumnName="LAST_COLLECTION_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnLAST_COLLECTION_AMOUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="LAST_COLLECTION_DATE" msprop:Generator_ColumnPropNameInTable="LAST_COLLECTION_DATEColumn" msprop:Generator_ColumnPropNameInRow="LAST_COLLECTION_DATE" msprop:Generator_UserColumnName="LAST_COLLECTION_DATE" msprop:Generator_ColumnVarNameInTable="columnLAST_COLLECTION_DATE" type="xs:string" minOccurs="0" />
+              <xs:element name="TDS_AMOUNT" msprop:Generator_ColumnPropNameInTable="TDS_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="TDS_AMOUNT" msprop:Generator_UserColumnName="TDS_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnTDS_AMOUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="NET_INVOICE_AMOUNT" msprop:Generator_ColumnPropNameInTable="NET_INVOICE_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="NET_INVOICE_AMOUNT" msprop:Generator_UserColumnName="NET_INVOICE_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnNET_INVOICE_AMOUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="INVOICE_QTY" msprop:Generator_ColumnPropNameInTable="INVOICE_QTYColumn" msprop:Generator_ColumnPropNameInRow="INVOICE_QTY" msprop:Generator_UserColumnName="INVOICE_QTY" msprop:Generator_ColumnVarNameInTable="columnINVOICE_QTY" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TOTAL_AMOUNT" msprop:Generator_ColumnPropNameInTable="TOTAL_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="TOTAL_AMOUNT" msprop:Generator_UserColumnName="TOTAL_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnTOTAL_AMOUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="CUST_DISCOUNT" msprop:Generator_ColumnPropNameInTable="CUST_DISCOUNTColumn" msprop:Generator_ColumnPropNameInRow="CUST_DISCOUNT" msprop:Generator_UserColumnName="CUST_DISCOUNT" msprop:Generator_ColumnVarNameInTable="columnCUST_DISCOUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="BONUS_DISCOUNT" msprop:Generator_ColumnPropNameInTable="BONUS_DISCOUNTColumn" msprop:Generator_ColumnPropNameInRow="BONUS_DISCOUNT" msprop:Generator_UserColumnName="BONUS_DISCOUNT" msprop:Generator_ColumnVarNameInTable="columnBONUS_DISCOUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="CONTACT_PERSON_NO" msprop:Generator_ColumnPropNameInTable="CONTACT_PERSON_NOColumn" msprop:Generator_ColumnPropNameInRow="CONTACT_PERSON_NO" msprop:Generator_UserColumnName="CONTACT_PERSON_NO" msprop:Generator_ColumnVarNameInTable="columnCONTACT_PERSON_NO" type="xs:string" minOccurs="0" />
+              <xs:element name="PRINT_COUNT" msprop:Generator_ColumnPropNameInTable="PRINT_COUNTColumn" msprop:Generator_ColumnPropNameInRow="PRINT_COUNT" msprop:Generator_UserColumnName="PRINT_COUNT" msprop:Generator_ColumnVarNameInTable="columnPRINT_COUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PRINT_PREVIEW_COUNT" msprop:Generator_ColumnPropNameInTable="PRINT_PREVIEW_COUNTColumn" msprop:Generator_ColumnPropNameInRow="PRINT_PREVIEW_COUNT" msprop:Generator_UserColumnName="PRINT_PREVIEW_COUNT" msprop:Generator_ColumnVarNameInTable="columnPRINT_PREVIEW_COUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="INVOICE_ADJUSTMENT" msprop:Generator_ColumnPropNameInTable="INVOICE_ADJUSTMENTColumn" msprop:Generator_ColumnPropNameInRow="INVOICE_ADJUSTMENT" msprop:Generator_UserColumnName="INVOICE_ADJUSTMENT" msprop:Generator_ColumnVarNameInTable="columnINVOICE_ADJUSTMENT" type="xs:string" minOccurs="0" />
+              <xs:element name="INV_GIFT_DETAILS" msprop:Generator_ColumnPropNameInTable="INV_GIFT_DETAILSColumn" msprop:Generator_ColumnPropNameInRow="INV_GIFT_DETAILS" msprop:Generator_UserColumnName="INV_GIFT_DETAILS" msprop:Generator_ColumnVarNameInTable="columnINV_GIFT_DETAILS" type="xs:string" minOccurs="0" />
+              <xs:element name="TYPE" msprop:Generator_ColumnPropNameInTable="TYPEColumn" msprop:Generator_ColumnPropNameInRow="TYPE" msprop:Generator_UserColumnName="TYPE" msprop:Generator_ColumnVarNameInTable="columnTYPE" type="xs:string" minOccurs="0" />
+              <xs:element name="INVOICE_UNIT_NAME" msprop:Generator_ColumnPropNameInTable="INVOICE_UNIT_NAMEColumn" msprop:Generator_ColumnPropNameInRow="INVOICE_UNIT_NAME" msprop:Generator_UserColumnName="INVOICE_UNIT_NAME" msprop:Generator_ColumnVarNameInTable="columnINVOICE_UNIT_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="LOADING_CHARGE_AMOUNT" msprop:Generator_ColumnPropNameInTable="LOADING_CHARGE_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="LOADING_CHARGE_AMOUNT" msprop:Generator_UserColumnName="LOADING_CHARGE_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnLOADING_CHARGE_AMOUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="COMBO_DISCOUNT" msprop:Generator_ColumnPropNameInTable="COMBO_DISCOUNTColumn" msprop:Generator_ColumnPropNameInRow="COMBO_DISCOUNT" msprop:Generator_UserColumnName="COMBO_DISCOUNT" msprop:Generator_ColumnVarNameInTable="columnCOMBO_DISCOUNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="CUSTOMER_CONTACT" msprop:Generator_ColumnPropNameInTable="CUSTOMER_CONTACTColumn" msprop:Generator_ColumnPropNameInRow="CUSTOMER_CONTACT" msprop:Generator_UserColumnName="CUSTOMER_CONTACT" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_CONTACT" type="xs:string" minOccurs="0" />
+              <xs:element name="ADJUSTMENT_AMOUNT" msprop:Generator_UserColumnName="ADJUSTMENT_AMOUNT" msprop:Generator_ColumnPropNameInTable="ADJUSTMENT_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="ADJUSTMENT_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnADJUSTMENT_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="NET_ORDER_AMOUNT" msprop:Generator_UserColumnName="NET_ORDER_AMOUNT" msprop:Generator_ColumnPropNameInTable="NET_ORDER_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="NET_ORDER_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnNET_ORDER_AMOUNT" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1">
+      <xs:selector xpath=".//mstns:DataTable1" />
+      <xs:field xpath="mstns:CUSTOMER_CODE" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

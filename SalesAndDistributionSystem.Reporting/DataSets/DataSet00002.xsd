@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet00002" targetNamespace="http://tempuri.org/DataSet00002.xsd" xmlns:mstns="http://tempuri.org/DataSet00002.xsd" xmlns="http://tempuri.org/DataSet00002.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="1" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=silsqadb1;User ID=STL_ERP_SDS;Password=STL_SDS;Unicode=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="silsqadb1.STL_ERP_SDS" Provider="System.Data.OracleClient" />
+          <Connection ConnectionStringObject="Data Source=sildemodb1;User ID=STL_ERP_SDS;Password=STL_SDS;Unicode=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="sildemodb1.STL_ERP_SDS" Provider="System.Data.OracleClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet00002" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSet00002" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DataSet00002">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="VW_REPORT_HEADER_DATA" msprop:Generator_RowClassName="VW_REPORT_HEADER_DATARow" msprop:Generator_RowEvHandlerName="VW_REPORT_HEADER_DATARowChangeEventHandler" msprop:Generator_RowDeletedName="VW_REPORT_HEADER_DATARowDeleted" msprop:Generator_RowDeletingName="VW_REPORT_HEADER_DATARowDeleting" msprop:Generator_RowEvArgName="VW_REPORT_HEADER_DATARowChangeEvent" msprop:Generator_TablePropName="VW_REPORT_HEADER_DATA" msprop:Generator_RowChangedName="VW_REPORT_HEADER_DATARowChanged" msprop:Generator_UserTableName="VW_REPORT_HEADER_DATA" msprop:Generator_RowChangingName="VW_REPORT_HEADER_DATARowChanging" msprop:Generator_TableClassName="VW_REPORT_HEADER_DATADataTable" msprop:Generator_TableVarName="tableVW_REPORT_HEADER_DATA">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="COMPANY_ID" msdata:Caption="DataColumn1" msprop:Generator_UserColumnName="COMPANY_ID" msprop:Generator_ColumnPropNameInTable="COMPANY_IDColumn" msprop:Generator_ColumnPropNameInRow="COMPANY_ID" msprop:Generator_ColumnVarNameInTable="columnCOMPANY_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="COMPANY_NAME" msdata:Caption="DataColumn1" msprop:Generator_UserColumnName="COMPANY_NAME" msprop:Generator_ColumnPropNameInTable="COMPANY_NAMEColumn" msprop:Generator_ColumnPropNameInRow="COMPANY_NAME" msprop:Generator_ColumnVarNameInTable="columnCOMPANY_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="COMPANY_ADDRESS" msdata:Caption="DataColumn1" msprop:Generator_UserColumnName="COMPANY_ADDRESS" msprop:Generator_ColumnPropNameInTable="COMPANY_ADDRESSColumn" msprop:Generator_ColumnPropNameInRow="COMPANY_ADDRESS" msprop:Generator_ColumnVarNameInTable="columnCOMPANY_ADDRESS" type="xs:string" minOccurs="0" />
+              <xs:element name="DATE_FROM" msdata:Caption="DataColumn1" msprop:Generator_UserColumnName="DATE_FROM" msprop:Generator_ColumnPropNameInTable="DATE_FROMColumn" msprop:Generator_ColumnPropNameInRow="DATE_FROM" msprop:Generator_ColumnVarNameInTable="columnDATE_FROM" type="xs:string" minOccurs="0" />
+              <xs:element name="DATE_TO" msprop:Generator_UserColumnName="DATE_TO" msprop:Generator_ColumnPropNameInTable="DATE_TOColumn" msprop:Generator_ColumnPropNameInRow="DATE_TO" msprop:Generator_ColumnVarNameInTable="columnDATE_TO" type="xs:string" minOccurs="0" />
+              <xs:element name="PREVIEW" msprop:Generator_UserColumnName="PREVIEW" msprop:Generator_ColumnPropNameInTable="PREVIEWColumn" msprop:Generator_ColumnPropNameInRow="PREVIEW" msprop:Generator_ColumnVarNameInTable="columnPREVIEW" type="xs:string" minOccurs="0" />
+              <xs:element name="REPORT_TITLE" msprop:Generator_UserColumnName="REPORT_TITLE" msprop:Generator_ColumnPropNameInTable="REPORT_TITLEColumn" msprop:Generator_ColumnPropNameInRow="REPORT_TITLE" msprop:Generator_ColumnVarNameInTable="columnREPORT_TITLE" type="xs:string" minOccurs="0" />
+              <xs:element name="YEAR" msprop:Generator_ColumnPropNameInRow="YEAR" msprop:Generator_ColumnPropNameInTable="YEARColumn" msprop:Generator_ColumnVarNameInTable="columnYEAR" msprop:Generator_UserColumnName="YEAR" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

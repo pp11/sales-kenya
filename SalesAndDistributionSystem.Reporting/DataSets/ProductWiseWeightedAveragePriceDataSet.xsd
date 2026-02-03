@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="ProductWiseWeightedAveragePriceDataSet" targetNamespace="http://tempuri.org/ProductWiseWeightedAveragePriceDataSet.xsd" xmlns:mstns="http://tempuri.org/ProductWiseWeightedAveragePriceDataSet.xsd" xmlns="http://tempuri.org/ProductWiseWeightedAveragePriceDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="ProductWiseWeightedAveragePriceDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="ProductWiseWeightedAveragePriceDataSet" msprop:Generator_DataSetName="ProductWiseWeightedAveragePriceDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable" msprop:Generator_RowEvHandlerName="DataTableRowChangeEventHandler" msprop:Generator_RowDeletedName="DataTableRowDeleted" msprop:Generator_RowDeletingName="DataTableRowDeleting" msprop:Generator_RowEvArgName="DataTableRowChangeEvent" msprop:Generator_TablePropName="DataTable" msprop:Generator_RowChangedName="DataTableRowChanged" msprop:Generator_RowChangingName="DataTableRowChanging" msprop:Generator_TableClassName="DataTableDataTable" msprop:Generator_RowClassName="DataTableRow" msprop:Generator_TableVarName="tableDataTable" msprop:Generator_UserTableName="DataTable">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="INVENTORY_TYPE" msprop:Generator_ColumnPropNameInRow="INVENTORY_TYPE" msprop:Generator_ColumnPropNameInTable="INVENTORY_TYPEColumn" msprop:Generator_ColumnVarNameInTable="columnINVENTORY_TYPE" msprop:Generator_UserColumnName="INVENTORY_TYPE" type="xs:string" minOccurs="0" />
+              <xs:element name="INVENTORY_TYPE_NAME" msprop:Generator_ColumnPropNameInRow="INVENTORY_TYPE_NAME" msprop:Generator_ColumnPropNameInTable="INVENTORY_TYPE_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnINVENTORY_TYPE_NAME" msprop:Generator_UserColumnName="INVENTORY_TYPE_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="SKU_CODE" msprop:Generator_ColumnPropNameInRow="SKU_CODE" msprop:Generator_ColumnPropNameInTable="SKU_CODEColumn" msprop:Generator_ColumnVarNameInTable="columnSKU_CODE" msprop:Generator_UserColumnName="SKU_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="SKU_NAME" msprop:Generator_ColumnPropNameInRow="SKU_NAME" msprop:Generator_ColumnPropNameInTable="SKU_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnSKU_NAME" msprop:Generator_UserColumnName="SKU_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="PACK_SIZE" msprop:Generator_ColumnPropNameInRow="PACK_SIZE" msprop:Generator_ColumnPropNameInTable="PACK_SIZEColumn" msprop:Generator_ColumnVarNameInTable="columnPACK_SIZE" msprop:Generator_UserColumnName="PACK_SIZE" type="xs:string" minOccurs="0" />
+              <xs:element name="STOCK_QTY" msprop:Generator_ColumnPropNameInRow="STOCK_QTY" msprop:Generator_ColumnPropNameInTable="STOCK_QTYColumn" msprop:Generator_ColumnVarNameInTable="columnSTOCK_QTY" msprop:Generator_UserColumnName="STOCK_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="STOCK_PRICE" msprop:Generator_ColumnPropNameInRow="STOCK_PRICE" msprop:Generator_ColumnPropNameInTable="STOCK_PRICEColumn" msprop:Generator_ColumnVarNameInTable="columnSTOCK_PRICE" msprop:Generator_UserColumnName="STOCK_PRICE" type="xs:string" minOccurs="0" />
+              <xs:element name="STOCK_VALUE" msprop:Generator_ColumnPropNameInRow="STOCK_VALUE" msprop:Generator_ColumnPropNameInTable="STOCK_VALUEColumn" msprop:Generator_ColumnVarNameInTable="columnSTOCK_VALUE" msprop:Generator_UserColumnName="STOCK_VALUE" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

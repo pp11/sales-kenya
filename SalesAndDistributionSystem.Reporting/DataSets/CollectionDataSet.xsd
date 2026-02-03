@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="CollectionDataSet" targetNamespace="http://tempuri.org/CollectionDataSet.xsd" xmlns:mstns="http://tempuri.org/CollectionDataSet.xsd" xmlns="http://tempuri.org/CollectionDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="CollectionDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="CollectionDataSet" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="CollectionDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable" msprop:Generator_RowEvHandlerName="DataTableRowChangeEventHandler" msprop:Generator_RowDeletedName="DataTableRowDeleted" msprop:Generator_RowDeletingName="DataTableRowDeleting" msprop:Generator_RowEvArgName="DataTableRowChangeEvent" msprop:Generator_TablePropName="DataTable" msprop:Generator_RowChangedName="DataTableRowChanged" msprop:Generator_UserTableName="DataTable" msprop:Generator_RowChangingName="DataTableRowChanging" msprop:Generator_RowClassName="DataTableRow" msprop:Generator_TableClassName="DataTableDataTable" msprop:Generator_TableVarName="tableDataTable">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CUSTOMER_CODE" msprop:Generator_ColumnPropNameInTable="CUSTOMER_CODEColumn" msprop:Generator_ColumnPropNameInRow="CUSTOMER_CODE" msprop:Generator_UserColumnName="CUSTOMER_CODE" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="CUSTOMER_NAME" msprop:Generator_ColumnPropNameInTable="CUSTOMER_NAMEColumn" msprop:Generator_ColumnPropNameInRow="CUSTOMER_NAME" msprop:Generator_UserColumnName="CUSTOMER_NAME" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="COLL_AMT" msprop:Generator_ColumnPropNameInTable="COLL_AMTColumn" msprop:Generator_ColumnPropNameInRow="COLL_AMT" msprop:Generator_UserColumnName="COLL_AMT" msprop:Generator_ColumnVarNameInTable="columnCOLL_AMT" type="xs:string" minOccurs="0" />
+              <xs:element name="TDS_AMT" msprop:Generator_ColumnPropNameInTable="TDS_AMTColumn" msprop:Generator_ColumnPropNameInRow="TDS_AMT" msprop:Generator_UserColumnName="TDS_AMT" msprop:Generator_ColumnVarNameInTable="columnTDS_AMT" type="xs:string" minOccurs="0" />
+              <xs:element name="VDS_AMT" msprop:Generator_ColumnPropNameInTable="VDS_AMTColumn" msprop:Generator_ColumnPropNameInRow="VDS_AMT" msprop:Generator_UserColumnName="VDS_AMT" msprop:Generator_ColumnVarNameInTable="columnVDS_AMT" type="xs:string" minOccurs="0" />
+              <xs:element name="ADJ_AMT" msprop:Generator_ColumnPropNameInTable="ADJ_AMTColumn" msprop:Generator_ColumnPropNameInRow="ADJ_AMT" msprop:Generator_UserColumnName="ADJ_AMT" msprop:Generator_ColumnVarNameInTable="columnADJ_AMT" type="xs:string" minOccurs="0" />
+              <xs:element name="TOTAL_AMOUNT" msprop:Generator_ColumnPropNameInTable="TOTAL_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="TOTAL_AMOUNT" msprop:Generator_UserColumnName="TOTAL_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnTOTAL_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="ADV_AMT" msprop:Generator_ColumnPropNameInTable="ADV_AMTColumn" msprop:Generator_ColumnPropNameInRow="ADV_AMT" msprop:Generator_UserColumnName="ADV_AMT" msprop:Generator_ColumnVarNameInTable="columnADV_AMT" type="xs:string" minOccurs="0" />
+              <xs:element name="NET_COLL_AMT" msprop:Generator_ColumnPropNameInTable="NET_COLL_AMTColumn" msprop:Generator_ColumnPropNameInRow="NET_COLL_AMT" msprop:Generator_UserColumnName="NET_COLL_AMT" msprop:Generator_ColumnVarNameInTable="columnNET_COLL_AMT" type="xs:string" minOccurs="0" />
+              <xs:element name="REV_TOTAL_AMOUNT" msprop:Generator_UserColumnName="REV_TOTAL_AMOUNT" msprop:Generator_ColumnPropNameInTable="REV_TOTAL_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="REV_TOTAL_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnREV_TOTAL_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="REV_ADV_AMT" msprop:Generator_UserColumnName="REV_ADV_AMT" msprop:Generator_ColumnPropNameInTable="REV_ADV_AMTColumn" msprop:Generator_ColumnPropNameInRow="REV_ADV_AMT" msprop:Generator_ColumnVarNameInTable="columnREV_ADV_AMT" type="xs:string" minOccurs="0" />
+              <xs:element name="COLLECTION_AMOUNT" msprop:Generator_ColumnPropNameInRow="COLLECTION_AMOUNT" msprop:Generator_ColumnPropNameInTable="COLLECTION_AMOUNTColumn" msprop:Generator_ColumnVarNameInTable="columnCOLLECTION_AMOUNT" msprop:Generator_UserColumnName="COLLECTION_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="ADJUST_AMOUNT" msprop:Generator_ColumnPropNameInRow="ADJUST_AMOUNT" msprop:Generator_ColumnPropNameInTable="ADJUST_AMOUNTColumn" msprop:Generator_ColumnVarNameInTable="columnADJUST_AMOUNT" msprop:Generator_UserColumnName="ADJUST_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="GR_ADJ_AMOUNT" msprop:Generator_ColumnPropNameInRow="GR_ADJ_AMOUNT" msprop:Generator_ColumnPropNameInTable="GR_ADJ_AMOUNTColumn" msprop:Generator_ColumnVarNameInTable="columnGR_ADJ_AMOUNT" msprop:Generator_UserColumnName="GR_ADJ_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="REV_COLLECTION_AMOUNT" msprop:Generator_ColumnPropNameInRow="REV_COLLECTION_AMOUNT" msprop:Generator_ColumnPropNameInTable="REV_COLLECTION_AMOUNTColumn" msprop:Generator_ColumnVarNameInTable="columnREV_COLLECTION_AMOUNT" msprop:Generator_UserColumnName="REV_COLLECTION_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="REV_ADJUST_AMOUNT" msprop:Generator_ColumnPropNameInRow="REV_ADJUST_AMOUNT" msprop:Generator_ColumnPropNameInTable="REV_ADJUST_AMOUNTColumn" msprop:Generator_ColumnVarNameInTable="columnREV_ADJUST_AMOUNT" msprop:Generator_UserColumnName="REV_ADJUST_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="REV_GR_ADJ_AMOUNT" msprop:Generator_ColumnPropNameInRow="REV_GR_ADJ_AMOUNT" msprop:Generator_ColumnPropNameInTable="REV_GR_ADJ_AMOUNTColumn" msprop:Generator_ColumnVarNameInTable="columnREV_GR_ADJ_AMOUNT" msprop:Generator_UserColumnName="REV_GR_ADJ_AMOUNT" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

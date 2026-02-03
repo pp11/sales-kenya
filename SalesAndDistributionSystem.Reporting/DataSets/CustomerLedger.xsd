@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="CustomerLedger" targetNamespace="http://tempuri.org/CustomerLedger.xsd" xmlns:mstns="http://tempuri.org/CustomerLedger.xsd" xmlns="http://tempuri.org/CustomerLedger.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="CustomerLedger" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="CustomerLedger" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="CustomerLedger">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="CustomerLedger" msprop:Generator_RowEvHandlerName="CustomerLedgerRowChangeEventHandler" msprop:Generator_RowDeletedName="CustomerLedgerRowDeleted" msprop:Generator_RowDeletingName="CustomerLedgerRowDeleting" msprop:Generator_RowEvArgName="CustomerLedgerRowChangeEvent" msprop:Generator_TablePropName="_CustomerLedger" msprop:Generator_RowChangedName="CustomerLedgerRowChanged" msprop:Generator_UserTableName="CustomerLedger" msprop:Generator_RowChangingName="CustomerLedgerRowChanging" msprop:Generator_RowClassName="CustomerLedgerRow" msprop:Generator_TableClassName="CustomerLedgerDataTable" msprop:Generator_TableVarName="tableCustomerLedger">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CUSTOMER_CODE" msprop:Generator_ColumnPropNameInTable="CUSTOMER_CODEColumn" msprop:Generator_ColumnPropNameInRow="CUSTOMER_CODE" msprop:Generator_UserColumnName="CUSTOMER_CODE" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="CUSTOMER_NAME" msprop:Generator_ColumnPropNameInTable="CUSTOMER_NAMEColumn" msprop:Generator_ColumnPropNameInRow="CUSTOMER_NAME" msprop:Generator_UserColumnName="CUSTOMER_NAME" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="DOCUMENT_TYPE" msprop:Generator_ColumnPropNameInTable="DOCUMENT_TYPEColumn" msprop:Generator_ColumnPropNameInRow="DOCUMENT_TYPE" msprop:Generator_UserColumnName="DOCUMENT_TYPE" msprop:Generator_ColumnVarNameInTable="columnDOCUMENT_TYPE" type="xs:string" minOccurs="0" />
+              <xs:element name="DOCUMENT_TYPE_NAME" msprop:Generator_ColumnPropNameInTable="DOCUMENT_TYPE_NAMEColumn" msprop:Generator_ColumnPropNameInRow="DOCUMENT_TYPE_NAME" msprop:Generator_UserColumnName="DOCUMENT_TYPE_NAME" msprop:Generator_ColumnVarNameInTable="columnDOCUMENT_TYPE_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="REF_NO" msprop:Generator_ColumnPropNameInTable="REF_NOColumn" msprop:Generator_ColumnPropNameInRow="REF_NO" msprop:Generator_UserColumnName="REF_NO" msprop:Generator_ColumnVarNameInTable="columnREF_NO" type="xs:string" minOccurs="0" />
+              <xs:element name="REF_DATE" msprop:Generator_ColumnPropNameInTable="REF_DATEColumn" msprop:Generator_ColumnPropNameInRow="REF_DATE" msprop:Generator_UserColumnName="REF_DATE" msprop:Generator_ColumnVarNameInTable="columnREF_DATE" type="xs:string" minOccurs="0" />
+              <xs:element name="AMOUNT" msprop:Generator_ColumnPropNameInTable="AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="AMOUNT" msprop:Generator_UserColumnName="AMOUNT" msprop:Generator_ColumnVarNameInTable="columnAMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="BALANCE_AMOUNT" msprop:Generator_ColumnPropNameInTable="BALANCE_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="BALANCE_AMOUNT" msprop:Generator_UserColumnName="BALANCE_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnBALANCE_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="FI_TEXT" msprop:Generator_ColumnPropNameInTable="FI_TEXTColumn" msprop:Generator_ColumnPropNameInRow="FI_TEXT" msprop:Generator_UserColumnName="FI_TEXT" msprop:Generator_ColumnVarNameInTable="columnFI_TEXT" type="xs:string" minOccurs="0" />
+              <xs:element name="OPENING_AMOUNT" msprop:Generator_UserColumnName="OPENING_AMOUNT" msprop:Generator_ColumnPropNameInTable="OPENING_AMOUNTColumn" msprop:Generator_ColumnPropNameInRow="OPENING_AMOUNT" msprop:Generator_ColumnVarNameInTable="columnOPENING_AMOUNT" type="xs:string" minOccurs="0" />
+              <xs:element name="RCV_REF_NO" msprop:Generator_UserColumnName="RCV_REF_NO" msprop:Generator_ColumnPropNameInTable="RCV_REF_NOColumn" msprop:Generator_ColumnPropNameInRow="RCV_REF_NO" msprop:Generator_ColumnVarNameInTable="columnRCV_REF_NO" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

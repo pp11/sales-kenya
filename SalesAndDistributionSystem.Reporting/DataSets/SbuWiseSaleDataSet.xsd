@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="SbuWiseSaleDataSet" targetNamespace="http://tempuri.org/SbuWiseSaleDataSet.xsd" xmlns:mstns="http://tempuri.org/SbuWiseSaleDataSet.xsd" xmlns="http://tempuri.org/SbuWiseSaleDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="SbuWiseSaleDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="SbuWiseSaleDataSet" msprop:Generator_DataSetName="SbuWiseSaleDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable1" msprop:Generator_RowEvHandlerName="DataTable1RowChangeEventHandler" msprop:Generator_RowDeletedName="DataTable1RowDeleted" msprop:Generator_RowDeletingName="DataTable1RowDeleting" msprop:Generator_RowEvArgName="DataTable1RowChangeEvent" msprop:Generator_TablePropName="DataTable1" msprop:Generator_RowChangedName="DataTable1RowChanged" msprop:Generator_RowChangingName="DataTable1RowChanging" msprop:Generator_TableClassName="DataTable1DataTable" msprop:Generator_RowClassName="DataTable1Row" msprop:Generator_TableVarName="tableDataTable1" msprop:Generator_UserTableName="DataTable1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SBU_CODE" msprop:Generator_ColumnPropNameInRow="SBU_CODE" msprop:Generator_ColumnPropNameInTable="SBU_CODEColumn" msprop:Generator_ColumnVarNameInTable="columnSBU_CODE" msprop:Generator_UserColumnName="SBU_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="SBU_NAME" msprop:Generator_ColumnPropNameInRow="SBU_NAME" msprop:Generator_ColumnPropNameInTable="SBU_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnSBU_NAME" msprop:Generator_UserColumnName="SBU_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="MARKET_CODE" msprop:Generator_ColumnPropNameInRow="MARKET_CODE" msprop:Generator_ColumnPropNameInTable="MARKET_CODEColumn" msprop:Generator_ColumnVarNameInTable="columnMARKET_CODE" msprop:Generator_UserColumnName="MARKET_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="MARKET_NAME" msprop:Generator_ColumnPropNameInRow="MARKET_NAME" msprop:Generator_ColumnPropNameInTable="MARKET_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnMARKET_NAME" msprop:Generator_UserColumnName="MARKET_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="PRODUCT_SEASON_ID" msprop:Generator_ColumnPropNameInRow="PRODUCT_SEASON_ID" msprop:Generator_ColumnPropNameInTable="PRODUCT_SEASON_IDColumn" msprop:Generator_ColumnVarNameInTable="columnPRODUCT_SEASON_ID" msprop:Generator_UserColumnName="PRODUCT_SEASON_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="PRODUCT_SEASON_NAME" msprop:Generator_ColumnPropNameInRow="PRODUCT_SEASON_NAME" msprop:Generator_ColumnPropNameInTable="PRODUCT_SEASON_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnPRODUCT_SEASON_NAME" msprop:Generator_UserColumnName="PRODUCT_SEASON_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="TARGET_VAL" msprop:Generator_ColumnPropNameInRow="TARGET_VAL" msprop:Generator_ColumnPropNameInTable="TARGET_VALColumn" msprop:Generator_ColumnVarNameInTable="columnTARGET_VAL" msprop:Generator_UserColumnName="TARGET_VAL" type="xs:string" minOccurs="0" />
+              <xs:element name="AS_ON_SALES_VALUE" msprop:Generator_ColumnPropNameInRow="AS_ON_SALES_VALUE" msprop:Generator_ColumnPropNameInTable="AS_ON_SALES_VALUEColumn" msprop:Generator_ColumnVarNameInTable="columnAS_ON_SALES_VALUE" msprop:Generator_UserColumnName="AS_ON_SALES_VALUE" type="xs:string" minOccurs="0" />
+              <xs:element name="CUMM_SALES_VALUE" msprop:Generator_ColumnPropNameInRow="CUMM_SALES_VALUE" msprop:Generator_ColumnPropNameInTable="CUMM_SALES_VALUEColumn" msprop:Generator_ColumnVarNameInTable="columnCUMM_SALES_VALUE" msprop:Generator_UserColumnName="CUMM_SALES_VALUE" type="xs:string" minOccurs="0" />
+              <xs:element name="ACHIEVEMENT" msprop:Generator_ColumnPropNameInRow="ACHIEVEMENT" msprop:Generator_ColumnPropNameInTable="ACHIEVEMENTColumn" msprop:Generator_ColumnVarNameInTable="columnACHIEVEMENT" msprop:Generator_UserColumnName="ACHIEVEMENT" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

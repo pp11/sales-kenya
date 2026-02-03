@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="CustomerInfoDataSet" targetNamespace="http://tempuri.org/CustomerInfoDataSet.xsd" xmlns:mstns="http://tempuri.org/CustomerInfoDataSet.xsd" xmlns="http://tempuri.org/CustomerInfoDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=silsqadb1;Persist Security Info=True;User ID=STL_ERP_SDS;Password=STL_SDS;Unicode=True" IsAppSettingsProperty="false" Modifier="Assembly" Name="silsqadb1.STL_ERP_SDS" Provider="System.Data.OracleClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="CustomerInfoDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="CustomerInfoDataSet" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="CustomerInfoDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable1" msprop:Generator_RowEvHandlerName="DataTable1RowChangeEventHandler" msprop:Generator_RowDeletedName="DataTable1RowDeleted" msprop:Generator_RowDeletingName="DataTable1RowDeleting" msprop:Generator_RowEvArgName="DataTable1RowChangeEvent" msprop:Generator_TablePropName="DataTable1" msprop:Generator_RowChangedName="DataTable1RowChanged" msprop:Generator_RowChangingName="DataTable1RowChanging" msprop:Generator_TableClassName="DataTable1DataTable" msprop:Generator_RowClassName="DataTable1Row" msprop:Generator_TableVarName="tableDataTable1" msprop:Generator_UserTableName="DataTable1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AREA_CODE" msprop:Generator_ColumnPropNameInRow="AREA_CODE" msprop:Generator_ColumnPropNameInTable="AREA_CODEColumn" msprop:Generator_ColumnVarNameInTable="columnAREA_CODE" msprop:Generator_UserColumnName="AREA_CODE">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AREA_NAME" msprop:Generator_ColumnPropNameInRow="AREA_NAME" msprop:Generator_ColumnPropNameInTable="AREA_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnAREA_NAME" msprop:Generator_UserColumnName="AREA_NAME">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TERRITORY_ID" msprop:Generator_ColumnPropNameInRow="TERRITORY_ID" msprop:Generator_ColumnPropNameInTable="TERRITORY_IDColumn" msprop:Generator_ColumnVarNameInTable="columnTERRITORY_ID" msprop:Generator_UserColumnName="TERRITORY_ID" type="xs:decimal" />
+              <xs:element name="TERRITORY_CODE" msprop:Generator_ColumnPropNameInRow="TERRITORY_CODE" msprop:Generator_ColumnPropNameInTable="TERRITORY_CODEColumn" msprop:Generator_ColumnVarNameInTable="columnTERRITORY_CODE" msprop:Generator_UserColumnName="TERRITORY_CODE">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TERRITORY_NAME" msprop:Generator_ColumnPropNameInRow="TERRITORY_NAME" msprop:Generator_ColumnPropNameInTable="TERRITORY_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnTERRITORY_NAME" msprop:Generator_UserColumnName="TERRITORY_NAME">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MARKET_ID" msprop:Generator_ColumnPropNameInRow="MARKET_ID" msprop:Generator_ColumnPropNameInTable="MARKET_IDColumn" msprop:Generator_ColumnVarNameInTable="columnMARKET_ID" msprop:Generator_UserColumnName="MARKET_ID" type="xs:decimal" />
+              <xs:element name="MARKET_CODE" msprop:Generator_ColumnPropNameInRow="MARKET_CODE" msprop:Generator_ColumnPropNameInTable="MARKET_CODEColumn" msprop:Generator_ColumnVarNameInTable="columnMARKET_CODE" msprop:Generator_UserColumnName="MARKET_CODE">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MARKET_NAME" msprop:Generator_ColumnPropNameInRow="MARKET_NAME" msprop:Generator_ColumnPropNameInTable="MARKET_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnMARKET_NAME" msprop:Generator_UserColumnName="MARKET_NAME">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="INVOICE_FLAG" msprop:Generator_ColumnPropNameInRow="INVOICE_FLAG" msprop:Generator_ColumnPropNameInTable="INVOICE_FLAGColumn" msprop:Generator_ColumnVarNameInTable="columnINVOICE_FLAG" msprop:Generator_UserColumnName="INVOICE_FLAG" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CUSTOMER_ID" msprop:Generator_ColumnPropNameInRow="CUSTOMER_ID" msprop:Generator_ColumnPropNameInTable="CUSTOMER_IDColumn" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_ID" msprop:Generator_UserColumnName="CUSTOMER_ID" type="xs:decimal" minOccurs="0" />
+              <xs:element name="CUSTOMER_CODE" msprop:Generator_ColumnPropNameInRow="CUSTOMER_CODE" msprop:Generator_ColumnPropNameInTable="CUSTOMER_CODEColumn" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_CODE" msprop:Generator_UserColumnName="CUSTOMER_CODE">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CUSTOMER_NAME" msprop:Generator_ColumnPropNameInRow="CUSTOMER_NAME" msprop:Generator_ColumnPropNameInTable="CUSTOMER_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_NAME" msprop:Generator_UserColumnName="CUSTOMER_NAME">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CUSTOMER_ADDRESS" msprop:Generator_ColumnPropNameInRow="CUSTOMER_ADDRESS" msprop:Generator_ColumnPropNameInTable="CUSTOMER_ADDRESSColumn" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_ADDRESS" msprop:Generator_UserColumnName="CUSTOMER_ADDRESS" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="250" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CUSTOMER_TYPE_NAME" msprop:Generator_ColumnPropNameInRow="CUSTOMER_TYPE_NAME" msprop:Generator_ColumnPropNameInTable="CUSTOMER_TYPE_NAMEColumn" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_TYPE_NAME" msprop:Generator_UserColumnName="CUSTOMER_TYPE_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="CUSTOMER_EMAIL" msprop:Generator_ColumnPropNameInRow="CUSTOMER_EMAIL" msprop:Generator_ColumnPropNameInTable="CUSTOMER_EMAILColumn" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_EMAIL" msprop:Generator_UserColumnName="CUSTOMER_EMAIL" type="xs:string" minOccurs="0" />
+              <xs:element name="SHIPPING_ADDRESS" msprop:Generator_ColumnPropNameInRow="SHIPPING_ADDRESS" msprop:Generator_ColumnPropNameInTable="SHIPPING_ADDRESSColumn" msprop:Generator_ColumnVarNameInTable="columnSHIPPING_ADDRESS" msprop:Generator_UserColumnName="SHIPPING_ADDRESS" type="xs:string" minOccurs="0" />
+              <xs:element name="CUSTOMER_CONTACT" msprop:Generator_ColumnPropNameInRow="CUSTOMER_CONTACT" msprop:Generator_ColumnPropNameInTable="CUSTOMER_CONTACTColumn" msprop:Generator_ColumnVarNameInTable="columnCUSTOMER_CONTACT" msprop:Generator_UserColumnName="CUSTOMER_CONTACT" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

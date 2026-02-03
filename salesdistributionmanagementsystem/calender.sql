@@ -1,0 +1,58 @@
+CREATE TABLE CALENDAR (
+    CALENDAR_DATE     DATE,
+    CALENDAR_DAY      VARCHAR2(10),
+    CALENDAR_MONTH    VARCHAR2(10),
+    CALENDAR_QUARTER  VARCHAR2(10),
+    CALENDAR_YEAR     VARCHAR2(10),
+    DAY_OF_WEEK_NUM   NUMBER(1),
+    DAY_OF_WEEK_NAME  VARCHAR2(10),
+    DATE_NUM          VARCHAR2(10),
+    QUARTER_CD        VARCHAR2(10),
+    MONTH_NAME_CD     VARCHAR2(10),
+    FULL_MONTH_NAME   VARCHAR2(10),
+    HOLIDAY_NAME      VARCHAR2(50),
+    HOLIDAY_FLAG      NUMBER(1)
+);
+
+DECLARE
+    START_DATE DATE;
+    END_DATE DATE;
+BEGIN
+    START_DATE := TO_DATE('01/01/2025', 'DD/MM/YYYY');
+    END_DATE := START_DATE + 365;
+
+    WHILE START_DATE <= END_DATE LOOP
+        INSERT INTO CALENDAR (
+            CALENDAR_DATE,
+            CALENDAR_DAY,
+            CALENDAR_MONTH,
+            CALENDAR_QUARTER,
+            CALENDAR_YEAR,
+            DAY_OF_WEEK_NUM,
+            DAY_OF_WEEK_NAME,
+            DATE_NUM,
+            QUARTER_CD,
+            MONTH_NAME_CD,
+            FULL_MONTH_NAME,
+            HOLIDAY_NAME,
+            HOLIDAY_FLAG
+        ) VALUES (
+            START_DATE,
+            TO_CHAR(START_DATE, 'DD'),
+            TO_CHAR(START_DATE, 'MM'),
+            TO_CHAR(START_DATE, 'Q'),
+            TO_CHAR(START_DATE, 'YYYY'),
+            CASE WHEN TO_CHAR(START_DATE, 'D') = '1' THEN 7 ELSE TO_CHAR(START_DATE, 'D') - 1 END,
+            TO_CHAR(START_DATE, 'DY'),
+            TO_CHAR(START_DATE, 'YYYYMMDD'),
+            TO_CHAR(START_DATE, 'YYYY') || 'Q' || TO_CHAR(START_DATE, 'Q'),
+            TO_CHAR(START_DATE, 'MON'),
+            TO_CHAR(START_DATE, 'MONTH'),
+            NULL,
+            0
+        );
+
+        START_DATE := START_DATE + 1;
+    END LOOP;
+END;
+/

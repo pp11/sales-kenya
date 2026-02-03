@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DateWiseStockRegisterDataSet" targetNamespace="http://tempuri.org/DateWiseStockRegisterDataSet.xsd" xmlns:mstns="http://tempuri.org/DateWiseStockRegisterDataSet.xsd" xmlns="http://tempuri.org/DateWiseStockRegisterDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DateWiseStockRegisterDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DateWiseStockRegisterDataSet" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DateWiseStockRegisterDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="StockRegisterDataTable" msprop:Generator_RowEvHandlerName="StockRegisterDataTableRowChangeEventHandler" msprop:Generator_RowDeletedName="StockRegisterDataTableRowDeleted" msprop:Generator_RowDeletingName="StockRegisterDataTableRowDeleting" msprop:Generator_RowEvArgName="StockRegisterDataTableRowChangeEvent" msprop:Generator_TablePropName="StockRegisterDataTable" msprop:Generator_RowChangedName="StockRegisterDataTableRowChanged" msprop:Generator_UserTableName="StockRegisterDataTable" msprop:Generator_RowChangingName="StockRegisterDataTableRowChanging" msprop:Generator_RowClassName="StockRegisterDataTableRow" msprop:Generator_TableClassName="StockRegisterDataTableDataTable" msprop:Generator_TableVarName="tableStockRegisterDataTable">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="INVENTORY_TYPE_NAME" msprop:Generator_ColumnPropNameInTable="INVENTORY_TYPE_NAMEColumn" msprop:Generator_ColumnPropNameInRow="INVENTORY_TYPE_NAME" msprop:Generator_UserColumnName="INVENTORY_TYPE_NAME" msprop:Generator_ColumnVarNameInTable="columnINVENTORY_TYPE_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="SKU_CODE" msprop:Generator_ColumnPropNameInTable="SKU_CODEColumn" msprop:Generator_ColumnPropNameInRow="SKU_CODE" msprop:Generator_UserColumnName="SKU_CODE" msprop:Generator_ColumnVarNameInTable="columnSKU_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="SKU_NAME" msprop:Generator_ColumnPropNameInTable="SKU_NAMEColumn" msprop:Generator_ColumnPropNameInRow="SKU_NAME" msprop:Generator_UserColumnName="SKU_NAME" msprop:Generator_ColumnVarNameInTable="columnSKU_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="PACK_SIZE" msprop:Generator_ColumnPropNameInTable="PACK_SIZEColumn" msprop:Generator_ColumnPropNameInRow="PACK_SIZE" msprop:Generator_UserColumnName="PACK_SIZE" msprop:Generator_ColumnVarNameInTable="columnPACK_SIZE" type="xs:string" minOccurs="0" />
+              <xs:element name="STOCK_PRICE" msprop:Generator_ColumnPropNameInTable="STOCK_PRICEColumn" msprop:Generator_ColumnPropNameInRow="STOCK_PRICE" msprop:Generator_UserColumnName="STOCK_PRICE" msprop:Generator_ColumnVarNameInTable="columnSTOCK_PRICE" type="xs:string" minOccurs="0" />
+              <xs:element name="OPENING_QTY" msprop:Generator_ColumnPropNameInTable="OPENING_QTYColumn" msprop:Generator_ColumnPropNameInRow="OPENING_QTY" msprop:Generator_UserColumnName="OPENING_QTY" msprop:Generator_ColumnVarNameInTable="columnOPENING_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="RECEIVE_QTY" msprop:Generator_ColumnPropNameInTable="RECEIVE_QTYColumn" msprop:Generator_ColumnPropNameInRow="RECEIVE_QTY" msprop:Generator_UserColumnName="RECEIVE_QTY" msprop:Generator_ColumnVarNameInTable="columnRECEIVE_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="INVOICE_QTY" msprop:Generator_ColumnPropNameInTable="INVOICE_QTYColumn" msprop:Generator_ColumnPropNameInRow="INVOICE_QTY" msprop:Generator_UserColumnName="INVOICE_QTY" msprop:Generator_ColumnVarNameInTable="columnINVOICE_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="BONUS_QTY" msprop:Generator_ColumnPropNameInTable="BONUS_QTYColumn" msprop:Generator_ColumnPropNameInRow="BONUS_QTY" msprop:Generator_UserColumnName="BONUS_QTY" msprop:Generator_ColumnVarNameInTable="columnBONUS_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="RETURN_QTY" msprop:Generator_ColumnPropNameInTable="RETURN_QTYColumn" msprop:Generator_ColumnPropNameInRow="RETURN_QTY" msprop:Generator_UserColumnName="RETURN_QTY" msprop:Generator_ColumnVarNameInTable="columnRETURN_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="RET_BONUS_QTY" msprop:Generator_ColumnPropNameInTable="RET_BONUS_QTYColumn" msprop:Generator_ColumnPropNameInRow="RET_BONUS_QTY" msprop:Generator_UserColumnName="RET_BONUS_QTY" msprop:Generator_ColumnVarNameInTable="columnRET_BONUS_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="RECEIVE_CANCEL_QTY" msprop:Generator_ColumnPropNameInTable="RECEIVE_CANCEL_QTYColumn" msprop:Generator_ColumnPropNameInRow="RECEIVE_CANCEL_QTY" msprop:Generator_UserColumnName="RECEIVE_CANCEL_QTY" msprop:Generator_ColumnVarNameInTable="columnRECEIVE_CANCEL_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="ADJUSTMENT_QTY" msprop:Generator_ColumnPropNameInTable="ADJUSTMENT_QTYColumn" msprop:Generator_ColumnPropNameInRow="ADJUSTMENT_QTY" msprop:Generator_UserColumnName="ADJUSTMENT_QTY" msprop:Generator_ColumnVarNameInTable="columnADJUSTMENT_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="STOCK_TRANSFER" msprop:Generator_ColumnPropNameInTable="STOCK_TRANSFERColumn" msprop:Generator_ColumnPropNameInRow="STOCK_TRANSFER" msprop:Generator_UserColumnName="STOCK_TRANSFER" msprop:Generator_ColumnVarNameInTable="columnSTOCK_TRANSFER" type="xs:string" minOccurs="0" />
+              <xs:element name="STOCK_TRANS_RECEIVE" msprop:Generator_ColumnPropNameInTable="STOCK_TRANS_RECEIVEColumn" msprop:Generator_ColumnPropNameInRow="STOCK_TRANS_RECEIVE" msprop:Generator_UserColumnName="STOCK_TRANS_RECEIVE" msprop:Generator_ColumnVarNameInTable="columnSTOCK_TRANS_RECEIVE" type="xs:string" minOccurs="0" />
+              <xs:element name="CLOSING_QTY" msprop:Generator_ColumnPropNameInTable="CLOSING_QTYColumn" msprop:Generator_ColumnPropNameInRow="CLOSING_QTY" msprop:Generator_UserColumnName="CLOSING_QTY" msprop:Generator_ColumnVarNameInTable="columnCLOSING_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="CLOSING_VALUE" msprop:Generator_ColumnPropNameInTable="CLOSING_VALUEColumn" msprop:Generator_ColumnPropNameInRow="CLOSING_VALUE" msprop:Generator_UserColumnName="CLOSING_VALUE" msprop:Generator_ColumnVarNameInTable="columnCLOSING_VALUE" type="xs:string" minOccurs="0" />
+              <xs:element name="UNIT_NAME" msprop:Generator_ColumnPropNameInTable="UNIT_NAMEColumn" msprop:Generator_ColumnPropNameInRow="UNIT_NAME" msprop:Generator_UserColumnName="UNIT_NAME" msprop:Generator_ColumnVarNameInTable="columnUNIT_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="WAREHOUSE_NAME" msprop:Generator_UserColumnName="WAREHOUSE_NAME" msprop:Generator_ColumnPropNameInTable="WAREHOUSE_NAMEColumn" msprop:Generator_ColumnPropNameInRow="WAREHOUSE_NAME" msprop:Generator_ColumnVarNameInTable="columnWAREHOUSE_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="GAIN_ADJ_QTY" msdata:Caption="DataColumn1" msprop:Generator_UserColumnName="GAIN_ADJ_QTY" msprop:Generator_ColumnPropNameInTable="GAIN_ADJ_QTYColumn" msprop:Generator_ColumnPropNameInRow="GAIN_ADJ_QTY" msprop:Generator_ColumnVarNameInTable="columnGAIN_ADJ_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="LOSS_ADJ_QTY" msdata:Caption="DataColumn1" msprop:Generator_UserColumnName="LOSS_ADJ_QTY" msprop:Generator_ColumnPropNameInTable="LOSS_ADJ_QTYColumn" msprop:Generator_ColumnPropNameInRow="LOSS_ADJ_QTY" msprop:Generator_ColumnVarNameInTable="columnLOSS_ADJ_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="TRANSFORM_QTY" msdata:Caption="DataColumn1" msprop:Generator_UserColumnName="TRANSFORM_QTY" msprop:Generator_ColumnPropNameInTable="TRANSFORM_QTYColumn" msprop:Generator_ColumnPropNameInRow="TRANSFORM_QTY" msprop:Generator_ColumnVarNameInTable="columnTRANSFORM_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="TRANSFORM_RCV_QTY" msprop:Generator_UserColumnName="TRANSFORM_RCV_QTY" msprop:Generator_ColumnPropNameInTable="TRANSFORM_RCV_QTYColumn" msprop:Generator_ColumnPropNameInRow="TRANSFORM_RCV_QTY" msprop:Generator_ColumnVarNameInTable="columnTRANSFORM_RCV_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="WAREHOUSE_TYPE" msprop:Generator_ColumnPropNameInRow="WAREHOUSE_TYPE" msprop:Generator_ColumnPropNameInTable="WAREHOUSE_TYPEColumn" msprop:Generator_ColumnVarNameInTable="columnWAREHOUSE_TYPE" msprop:Generator_UserColumnName="WAREHOUSE_TYPE" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

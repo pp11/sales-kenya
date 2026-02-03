@@ -1,0 +1,159 @@
+CREATE OR REPLACE FUNCTION STL_ERP_SDS.FN_delivery_slip_REPORT(vDATE  DATE,vCUSTOMER_ID VARCHAR2,
+vDIVISION_ID VARCHAR2,vREGION_ID VARCHAR2  ,vAREA_ID VARCHAR2, vTERRITORY_ID  VARCHAR2,vMARKET_ID VARCHAR2,
+vUNIT_ID    NUMBER,
+vCOMPANY_ID NUMBER ,
+vINVOICE_NO_FROM VARCHAR2,
+vINVOICE_NO_TO VARCHAR2
+)                                                       
+   RETURN SYS_REFCURSOR
+AS
+   RC_CUSTCUR   SYS_REFCURSOR;
+    pDATE     date;
+BEGIN
+pDATE:=trunc(vDATE);
+
+OPEN RC_CUSTCUR FOR
+  SELECT  C.CUSTOMER_ID
+    ,   C.CUSTOMER_CODE
+    ,   C.CUSTOMER_NAME
+    ,   C.CUSTOMER_ADDRESS
+    ,   A.SKU_CODE
+    ,   B.SKU_NAME
+    ,   A.SKU_ID
+    ,   B.PACK_SIZE
+    ,   B.SHIPPER_QTY
+    ,   A.BATCH_NO
+    ,   A.BATCH_ID
+    ,   (INVOICE_QTY+BONUS_QTY) BATCH_QTY
+    ,   ROUND((INVOICE_QTY+BONUS_QTY)/SHIPPER_QTY)||'Box'||','||MOD((INVOICE_QTY+BONUS_QTY),SHIPPER_QTY)||'Pcs' BATCH_QTY_BOX_PCS
+    ,   NVL(TOTAL_BONUS_QTY,0) TOTAL_BONUS_QTY
+    ,   NVL(TOTAL_INVOICE_QTY,0)TOTAL_INVOICE_QTY
+    ,   NVL(TOTAL_BONUS_QTY,0) +NVL(TOTAL_INVOICE_QTY,0) TOTAL_QTY
+    ,   ROUND((TOTAL_BONUS_QTY+TOTAL_INVOICE_QTY)/SHIPPER_QTY)||'Box'||','||MOD((TOTAL_BONUS_QTY+TOTAL_INVOICE_QTY),SHIPPER_QTY)||'Pcs' TOTAL_QTY_BOX_PCS
+    ,   MRP
+    ,   FN_DELIVERY_SLIP_WEIGHT (A.SKU_ID,A.SKU_CODE,B.PACK_SIZE, (NVL(TOTAL_BONUS_QTY,0) +NVL(TOTAL_INVOICE_QTY,0)) ,B.SHIPPER_QTY) GOODS_WEIGHT
+    ,   FN_DELIVERY_SLIP_GROSS_WEIGHT(A.SKU_ID,(NVL(TOTAL_BONUS_QTY,0) +NVL(TOTAL_INVOICE_QTY,0)),B.SHIPPER_QTY) GROSS_WEIGHT
+    ,   FN_DELIVERY_SLIP_NET_AMOUNT(vCUSTOMER_ID, vINVOICE_NO_FROM, vINVOICE_NO_TO) TOTAL_PRICE
+FROM    (   
+SELECT  SKU_CODE
+    ,   SKU_ID
+    ,   CUSTOMER_CODE
+    ,   CUSTOMER_ID
+    ,   BATCH_NO
+    ,   BATCH_ID
+    ,   SUM(INVOICE_QTY) INVOICE_QTY
+    ,   SUM(BONUS_QTY) BONUS_QTY
+FROM    (   SELECT  M.INVOICE_NO
+                ,   M.CUSTOMER_ID
+                ,   M.CUSTOMER_CODE
+                ,   D.SKU_CODE
+                ,   D.SKU_ID
+                ,   I.BATCH_NO
+                ,   I.BATCH_ID
+                ,   SUM(I.ISSUE_QTY) INVOICE_QTY
+                ,   0 BONUS_QTY
+            FROM    INVOICE_MST M
+                ,   INVOICE_DTL D
+                ,   INVOICE_ISSUE I
+            WHERE   M.MST_ID=D.MST_ID 
+            AND     D.DTL_ID=I.DTL_ID
+            AND     (TO_CHAR(M.CUSTOMER_ID)=vCUSTOMER_ID or NVL(vCUSTOMER_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.DIVISION_ID)=vDIVISION_ID OR NVL(vDIVISION_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.REGION_ID)=vREGION_ID OR NVL(vREGION_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.AREA_ID)=vAREA_ID OR NVL(vAREA_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.TERRITORY_ID)=vTERRITORY_ID OR NVL(vTERRITORY_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.MARKET_ID)=vMARKET_ID OR NVL(vMARKET_ID,'ALL')='ALL')
+            AND     M.INVOICE_NO BETWEEN vINVOICE_NO_FROM AND vINVOICE_NO_TO
+            AND     to_date(M.INVOICE_DATE) = to_date(pDATE)
+            GROUP BY  M.INVOICE_NO,M.CUSTOMER_ID, M.CUSTOMER_CODE,D.SKU_CODE,D.SKU_ID ,I.BATCH_NO ,I.BATCH_ID
+            UNION ALL
+            SELECT  m.INVOICE_NO
+                ,   M.CUSTOMER_ID
+                ,   M.CUSTOMER_CODE
+                ,   B.SKU_CODE 
+                ,   B.SKU_ID 
+                ,   B.BATCH_NO
+                ,   B.BATCH_ID
+                ,   0
+                ,   SUM(BONUS_QTY) BONUS_QTY
+            FROM    INVOICE_MST M
+                ,   INVOICE_DTL D
+                ,   INVOICE_BONUS B 
+            WHERE   M.MST_ID=D.MST_ID
+            AND     D.DTL_ID=B.DTL_ID
+            AND     (TO_CHAR(M.CUSTOMER_ID)=vCUSTOMER_ID or NVL(vCUSTOMER_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.DIVISION_ID)=vDIVISION_ID OR NVL(vDIVISION_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.REGION_ID)=vREGION_ID OR NVL(vREGION_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.AREA_ID)=vAREA_ID OR NVL(vAREA_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.TERRITORY_ID)=vTERRITORY_ID OR NVL(vTERRITORY_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.MARKET_ID)=vMARKET_ID OR NVL(vMARKET_ID,'ALL')='ALL')
+            AND     M.INVOICE_NO BETWEEN vINVOICE_NO_FROM AND vINVOICE_NO_TO
+            AND     trunc(M.INVOICE_DATE)= to_date(pDATE)
+            GROUP BY M.INVOICE_NO,M.CUSTOMER_ID, M.CUSTOMER_CODE,B.SKU_CODE,B.SKU_ID ,B.BATCH_NO ,B.BATCH_ID
+       )
+GROUP BY SKU_CODE,SKU_ID,CUSTOMER_CODE,CUSTOMER_ID,BATCH_NO,BATCH_ID
+      ) A,      
+     (SELECT  
+                  M.CUSTOMER_ID                
+                ,   D.SKU_ID                
+                ,   SUM(I.ISSUE_QTY) TOTAL_INVOICE_QTY                
+            FROM    INVOICE_MST M
+                ,   INVOICE_DTL D
+                ,   INVOICE_ISSUE I
+            WHERE   M.MST_ID=D.MST_ID 
+            AND     D.DTL_ID=I.DTL_ID            
+            AND     (TO_CHAR(M.CUSTOMER_ID)=vCUSTOMER_ID or NVL(vCUSTOMER_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.DIVISION_ID)=vDIVISION_ID OR NVL(vDIVISION_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.REGION_ID)=vREGION_ID OR NVL(vREGION_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.AREA_ID)=vAREA_ID OR NVL(vAREA_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.TERRITORY_ID)=vTERRITORY_ID OR NVL(vTERRITORY_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.MARKET_ID)=vMARKET_ID OR NVL(vMARKET_ID,'ALL')='ALL')
+            AND     M.INVOICE_NO BETWEEN vINVOICE_NO_FROM AND vINVOICE_NO_TO
+            AND     trunc(M.INVOICE_DATE)= to_date(pDATE)
+           GROUP BY M.CUSTOMER_ID ,D.SKU_ID   
+           ) ISS,
+           (SELECT  
+                  M.CUSTOMER_ID                
+                ,   D.SKU_ID                
+                ,   SUM(I.BONUS_QTY) TOTAL_BONUS_QTY                
+            FROM    INVOICE_MST M
+                ,   INVOICE_DTL D
+                ,   INVOICE_BONUS I
+            WHERE   M.MST_ID=D.MST_ID 
+            AND     D.DTL_ID=I.DTL_ID
+            AND     (TO_CHAR(M.CUSTOMER_ID)=vCUSTOMER_ID or NVL(vCUSTOMER_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.DIVISION_ID)=vDIVISION_ID OR NVL(vDIVISION_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.REGION_ID)=vREGION_ID OR NVL(vREGION_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.AREA_ID)=vAREA_ID OR NVL(vAREA_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.TERRITORY_ID)=vTERRITORY_ID OR NVL(vTERRITORY_ID,'ALL')='ALL')
+            AND     (TO_CHAR(M.MARKET_ID)=vMARKET_ID OR NVL(vMARKET_ID,'ALL')='ALL')
+            AND     M.INVOICE_NO BETWEEN vINVOICE_NO_FROM AND vINVOICE_NO_TO
+            AND     trunc(M.INVOICE_DATE)= to_date(pDATE)
+           GROUP BY M.CUSTOMER_ID ,D.SKU_ID   
+           ) BNS
+    ,   PRODUCT_PRICE B
+    ,   CUSTOMER_INFO C
+WHERE   A.SKU_ID=B.SKU_ID
+AND     A.CUSTOMER_ID=C.CUSTOMER_ID
+AND     (C.CUSTOMER_ID=vCUSTOMER_ID or NVL(vCUSTOMER_ID,'ALL')='ALL')
+AND     A.CUSTOMER_ID||A.SKU_ID=ISS.CUSTOMER_ID||ISS.SKU_ID
+AND     A.CUSTOMER_ID=BNS.CUSTOMER_ID(+)
+AND    A.SKU_ID=BNS.SKU_ID(+)
+ORDER BY A.SKU_CODE;
+              
+ 
+   RETURN RC_CUSTCUR;
+EXCEPTION
+   WHEN NO_DATA_FOUND
+   THEN
+   
+    
+      OPEN RC_CUSTCUR FOR
+         SELECT *
+           FROM DUAL
+          WHERE 1 = 2;
+
+     
+      RETURN RC_CUSTCUR;
+END;
+/
